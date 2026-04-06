@@ -1,0 +1,22 @@
+yfinance
+pandas
+numpy
+torch
+torchvision
+torchaudio
+scikit-learn
+matplotlib
+seaborn
+plotly
+fastapi
+uvicorn
+streamlit
+joblib
+python-dotenv
+requests
+jupyter
+python-docx
+massive
+alpha_vantage
+alpha_vantage
+# pandas-ta (Using native Pandas indicators)
